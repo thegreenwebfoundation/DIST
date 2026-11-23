@@ -1,5 +1,5 @@
 {
-  "$schema": "https://dist.greenweb.org/schemas/dist/v0.0.1.json",
+  "$schema": "https://dist.greenweb.org/schema/dist/dist-v0.0.1.json",
   "organization": {
     "name": "Example SaaS Co",
     "description": "Mid-sized SaaS company, 200 employees, hybrid workforce, public cloud infrastructure.",
